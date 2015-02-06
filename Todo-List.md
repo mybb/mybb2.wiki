@@ -1,0 +1,14 @@
+## This is a rough list of items that need to be completed. Once an item is complete, please score it out with a strikethrough. If you are working on an issue, please make it _italic_ and add your name at the end in parentheses: `(Euan T)`.
+
+- _Models for all core items (threads, posts, forums, users)._ (Euan T)
+- _Migrations for all models._ (Euan T)
+- API design (for JavaScript and future expansion). Should make use of [thephpleague/fractal](https://github.com/thephpleague/fractal).
+- Controllers for basic forums/threads/posts.
+- Views for above controllers.
+- Layout for views (master views to provide main layout).
+- _Settings system._ (Euan T)
+- Permissions system.
+- Base CSS and images.
+- JavaScript.
+
+If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
