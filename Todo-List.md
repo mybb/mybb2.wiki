@@ -7,7 +7,7 @@
 - Views for above controllers.
 - Layout for views (master views to provide main layout).
 - _Settings system._ (Euan T)
-- Permissions system.
+- _Permissions system._ (Jitendra M)
 - Base CSS and images.
 - JavaScript.
 
