@@ -10,5 +10,7 @@
 - _Permissions system._ (Jitendra M)
 - Base CSS and images.
 - JavaScript.
+- _Basic hashing/authentication system._ (Jones)
+- _Parser._ (Jones)
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
