@@ -31,9 +31,21 @@
     $ vim .env
     ```
 
-5. Install migrations table and run migrations.
+5. Publish assets by packages
+
+   ```shell
+   $ php artisan vendor:publish
+   ```
+
+6. Install migrations table and run migrations.
 
     ```shell
     $ php artisan migrate:install
     $ php artisan migrate
     ```
+
+7. (Optional) Add Debug Data (aka Seeds)
+
+   ```shell
+   $ php artisan db:seed
+   ```
