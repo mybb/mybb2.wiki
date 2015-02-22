@@ -26,5 +26,10 @@
 - guest posting
 - activation on sign up (settings and acp should probably be added first)
 - _password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)
+- memberlist
+- edit-history
+- Messages
+- Notifications
+
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
