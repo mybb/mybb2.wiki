@@ -14,4 +14,17 @@
 - _Parser._ (Jones)
 - _Localization_ (ATofighi)
 
+- edit/delete (postbit)
+- who's online
+- ucp (in general)
+- acp (justin is working on a theme, but it also needs to be implemented)
+- announcements (general topic options)
+- moderators (permissions first)
+- captchas (permissions/settings first)
+- markdown parser (Euan implemented it, but some options need to be implemented)
+- unit testing
+- guest posting
+- activation on sign up (settings and acp should probably be added first)
+- _password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)
+
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
