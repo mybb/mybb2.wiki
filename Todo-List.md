@@ -10,8 +10,8 @@
 - _Permissions system._ (Jitendra M)
 - Base CSS and images.
 - JavaScript.
-- _Basic hashing/authentication system._ (Jones)
-- _Parser._ (Jones)
+- ~~_Basic hashing/authentication system._ (Jones)~~
+- ~~_Parser._ (Jones)~~
 - _Localization_ (ATofighi)
 
 - edit/delete (postbit)
@@ -25,11 +25,13 @@
 - unit testing
 - guest posting
 - activation on sign up (settings and acp should probably be added first)
-- _password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)
+- ~~_password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)~~
 - memberlist
 - edit-history
 - Messages
 - Notifications
+- _Pagination_ (Jones)
+- _Sorting_ (Jones)
 
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
