@@ -38,5 +38,6 @@
 - Plugin system
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
+- times (consider timezone, use relative time etc)
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
