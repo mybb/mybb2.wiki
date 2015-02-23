@@ -30,8 +30,8 @@
 - edit-history
 - Messages
 - Notifications
-~~- _Pagination_ (Jones)~~
-~~- _Sorting_ (Jones)~~
+- ~~_Pagination_ (Jones)~~
+- ~~_Sorting_ (Jones)~~
 - Search
 
 
