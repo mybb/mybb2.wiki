@@ -14,7 +14,7 @@
 - ~~_Parser._ (Jones)~~
 - _Localization_ (ATofighi)
 
-- _edit/delete_ (postbit)
+- ~~_edit/delete_ (postbit) (ATofighi)~~
 - who's online
 - ucp (in general)
 - acp (justin is working on a theme, but it also needs to be implemented)
