@@ -32,6 +32,7 @@
 - Notifications
 - _Pagination_ (Jones)
 - _Sorting_ (Jones)
+- Search
 
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
