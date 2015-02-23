@@ -13,7 +13,6 @@
 - ~~_Basic hashing/authentication system._ (Jones)~~
 - ~~_Parser._ (Jones)~~
 - _Localization_ (ATofighi)
-
 - ~~_edit/delete_ (postbit) (ATofighi)~~
 - who's online
 - ucp (in general)
@@ -33,6 +32,7 @@
 - ~~_Pagination_ (Jones)~~
 - ~~_Sorting_ (Jones)~~
 - Search
+- User Profile
 
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
