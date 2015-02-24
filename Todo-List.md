@@ -9,7 +9,7 @@
 - _Settings system._ (Euan T)
 - _Permissions system._ (Jitendra M)
 - Base CSS and images.
-- JavaScript.
+- JavaScript. (Paul can do some)
 - ~~_Basic hashing/authentication system._ (Jones)~~
 - ~~_Parser._ (Jones)~~
 - _Localization_ (ATofighi)
