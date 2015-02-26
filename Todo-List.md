@@ -12,7 +12,7 @@
 - JavaScript. (Paul can do some)
 - ~~_Basic hashing/authentication system._ (Jones)~~
 - ~~_Parser._ (Jones)~~
-- _Localization_ (ATofighi)
+- ~~_Localization_ (ATofighi)~~
 - ~~_edit/delete_ (postbit) (ATofighi)~~
 - who's online
 - _ucp (in general)_ (Jones)
@@ -34,7 +34,7 @@
 - Search
 - User Profile
 - Breadcrumb
-- _Soft Deleting_ (ATofighi)
+- ~~_Soft Deleting_ (ATofighi)~~
 - Plugin system
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
