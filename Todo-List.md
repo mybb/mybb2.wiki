@@ -25,7 +25,7 @@
 - guest posting
 - activation on sign up (settings and acp should probably be added first)
 - ~~_password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)~~
-- _memberlist_ (ATofighi)
+- ~~_memberlist_ (ATofighi)~~
 - edit-history
 - Messages
 - Notifications
