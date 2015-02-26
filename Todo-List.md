@@ -22,7 +22,7 @@
 - captchas (permissions/settings first)
 - markdown parser (Euan implemented it, but some options need to be implemented)
 - unit testing
-- guest posting
+- _guest posting_ (Jones)
 - activation on sign up (settings and acp should probably be added first)
 - ~~_password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)~~
 - ~~_memberlist_ (ATofighi)~~
