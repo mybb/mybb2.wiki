@@ -15,14 +15,14 @@
 - ~~_Localization_ (ATofighi)~~
 - ~~_edit/delete_ (postbit) (ATofighi)~~
 - who's online
-- _ucp (in general)_ (Jones)
+- ~~_ucp (in general)_ (Jones)~~
 - acp (justin is working on a theme, but it also needs to be implemented)
 - announcements (general topic options)
 - moderators (permissions first)
 - captchas (permissions/settings first)
 - markdown parser (Euan implemented it, but some options need to be implemented)
 - unit testing
-- _guest posting_ (Jones)
+- ~~_guest posting_ (Jones)~~
 - activation on sign up (settings and acp should probably be added first)
 - ~~_password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)~~
 - ~~_memberlist_ (ATofighi)~~
