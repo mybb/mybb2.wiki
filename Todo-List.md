@@ -33,7 +33,7 @@
 - ~~_Sorting_ (Jones)~~
 - Search
 - User Profile
-- _Breadcrumb_ (ATofighi)
+- ~~_Breadcrumb_ (ATofighi)~~
 - ~~_Soft Deleting_ (ATofighi)~~
 - Plugin system
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
