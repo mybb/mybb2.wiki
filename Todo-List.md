@@ -14,7 +14,7 @@
 - ~~_Parser._ (Jones)~~
 - ~~_Localization_ (ATofighi)~~
 - ~~_edit/delete_ (postbit) (ATofighi)~~
-- who's online
+- _who's online_ (Jones)
 - ~~_ucp (in general)_ (Jones)~~
 - acp (justin is working on a theme, but it also needs to be implemented)
 - announcements (general topic options)
