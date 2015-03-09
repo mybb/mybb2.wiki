@@ -35,7 +35,7 @@
 - User Profile
 - ~~_Breadcrumb_ (ATofighi)~~
 - ~~_Soft Deleting_ (ATofighi)~~
-- ~~_Plugin system_ (Josh after base from Euan or someone else)
+- Plugin system (Josh after base from Euan or someone else)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
 - times (consider timezone, use relative time etc)
