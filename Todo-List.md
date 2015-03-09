@@ -35,13 +35,13 @@
 - User Profile
 - ~~_Breadcrumb_ (ATofighi)~~
 - ~~_Soft Deleting_ (ATofighi)~~
-- Plugin system
+- ~~_Plugin system_ (Josh after base from Euan or someone else)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
 - times (consider timezone, use relative time etc)
 - RSS Syndication
 - Help Docs
-- Warning System
+- Warning System (Josh H)
 - Quote
 - Like
 
