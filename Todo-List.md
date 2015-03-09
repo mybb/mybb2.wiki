@@ -8,7 +8,7 @@
 - _Layout for views (master views to provide main layout)_ (ATofighi).
 - _Settings system._ (Euan T)
 - _Permissions system._ (Jitendra M)
-- Base CSS and images.
+- _Base CSS and images._ (Justin)
 - JavaScript. (Paul can do some)
 - ~~_Basic hashing/authentication system._ (Jones)~~
 - ~~_Parser._ (Jones)~~
