@@ -14,7 +14,7 @@
 - ~~_Parser._ (Jones)~~
 - ~~_Localization_ (ATofighi)~~
 - ~~_edit/delete_ (postbit) (ATofighi)~~
-- _who's online_ (Jones)
+- ~~_who's online_~~ (Jones)
 - ~~_ucp (in general)_ (Jones)~~
 - acp (justin is working on a theme, but it also needs to be implemented)
 - announcements (general topic options)
@@ -38,7 +38,8 @@
 - Plugin system (Josh after base from Euan or someone else)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
-- times (consider timezone, use relative time etc)
+- _times (consider timezone, use relative time etc)_ (Jones)
+- _multilanguage support_ (Jones)
 - RSS Syndication
 - Help Docs
 - Warning System (Josh H)
