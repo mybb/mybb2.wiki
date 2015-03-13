@@ -40,11 +40,12 @@
 - attachment support (multi upload)
 - _times (consider timezone, use relative time etc)_ (Jones)
 - _multilanguage support_ (Jones)
-- _Support RTL Languages_ (ATofighi)
+- _Support RTL Languages_ (Justin)
 - RSS Syndication
 - Help Docs
 - Warning System (Josh H)
 - Quote
 - Like
+- Polls
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
