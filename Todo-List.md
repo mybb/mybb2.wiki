@@ -40,7 +40,7 @@
 - attachment support (multi upload)
 - _times (consider timezone, use relative time etc)_ (Jones)
 - _multilanguage support_ (Jones)
-- _Support RTL Languages_ (ATofighi)
+- _Support RTL Languages_ (Justin)
 - RSS Syndication
 - Help Docs
 - Warning System (Josh H)
