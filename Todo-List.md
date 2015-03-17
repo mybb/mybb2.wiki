@@ -28,14 +28,14 @@
 - ~~_memberlist_ (AliReza)~~
 - edit-history
 - Messages
-- Notifications
+- Notifications (Will would like to call dibs)
 - ~~_Pagination_ (Jones)~~
 - ~~_Sorting_ (Jones)~~
 - ~~_Search_ (AliReza)~~
 - _User Profile_ (Will)
 - ~~_Breadcrumb_ (AliReza)~~
 - ~~_Soft Deleting_ (AliReza)~~
-- Plugin system (Josh after base from Euan or someone else)
+- Plugin system (Josh after base from Euan or someone else) (Will would like to work on this also)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
 - _times (consider timezone, use relative time etc)_ (Jones)
