@@ -31,7 +31,7 @@
 - Notifications
 - ~~_Pagination_ (Jones)~~
 - ~~_Sorting_ (Jones)~~
-- _Search_ (ATofighi)
+- ~~_Search_ (ATofighi)~~
 - User Profile (Will)
 - ~~_Breadcrumb_ (ATofighi)~~
 - ~~_Soft Deleting_ (ATofighi)~~
