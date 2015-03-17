@@ -32,7 +32,7 @@
 - ~~_Pagination_ (Jones)~~
 - ~~_Sorting_ (Jones)~~
 - ~~_Search_ (AliReza)~~
-- User Profile (Will)
+- _User Profile_ (Will)
 - ~~_Breadcrumb_ (AliReza)~~
 - ~~_Soft Deleting_ (AliReza)~~
 - Plugin system (Josh after base from Euan or someone else)
