@@ -12,8 +12,8 @@
 - JavaScript. (Paul can do some)
 - ~~_Basic hashing/authentication system._ (Jones)~~
 - ~~_Parser._ (Jones)~~
-- ~~_Localization_ (ATofighi)~~
-- ~~_edit/delete_ (postbit) (ATofighi)~~
+- ~~_Localization_ (AliReza)~~
+- ~~_edit/delete_ (postbit) (AliReza)~~
 - ~~_who's online_~~ (Jones)
 - ~~_ucp (in general)_ (Jones)~~
 - acp (justin is working on a theme, but it also needs to be implemented)
@@ -25,16 +25,16 @@
 - ~~_guest posting_ (Jones)~~
 - activation on sign up (settings and acp should probably be added first)
 - ~~_password reset (not sure whether it works, but it's likely using blade instead of twig)_ (Jones)~~
-- ~~_memberlist_ (ATofighi)~~
+- ~~_memberlist_ (AliReza)~~
 - edit-history
 - Messages
 - Notifications
 - ~~_Pagination_ (Jones)~~
 - ~~_Sorting_ (Jones)~~
-- ~~_Search_ (ATofighi)~~
+- ~~_Search_ (AliReza)~~
 - User Profile (Will)
-- ~~_Breadcrumb_ (ATofighi)~~
-- ~~_Soft Deleting_ (ATofighi)~~
+- ~~_Breadcrumb_ (AliReza)~~
+- ~~_Soft Deleting_ (AliReza)~~
 - Plugin system (Josh after base from Euan or someone else)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
@@ -44,7 +44,7 @@
 - RSS Syndication
 - Help Docs
 - Warning System (Josh H)
-- Quote
+- _Quote_ (AliReza)
 - Like
 
 If you think of any other tasks, please add them to this list and notify other developers via the MyBB 2.0 Development forum.
