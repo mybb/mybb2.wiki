@@ -38,8 +38,9 @@
 - Plugin system (Josh after base from Euan or someone else) (Will would like to work on this also)
 - topic/forum read, also should update the "new posts" counter/page and the indicators on index and topic list
 - attachment support (multi upload)
-- _times (consider timezone, use relative time etc)_ (Jones)
-- _multilanguage support_ (Jones)
+- ~~_times (consider timezone, use relative time etc)_ (Jones)~~
+- check whether DST works
+- ~~_multilanguage support_ (Jones)~~
 - ~~_Support RTL Languages_ (Justin)~~
 - RSS Syndication
 - Help Docs
