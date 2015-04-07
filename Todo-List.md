@@ -16,7 +16,7 @@
 - ~~_edit/delete_ (postbit) (AliReza)~~
 - ~~_who's online_~~ (Jones)
 - ~~_ucp (in general)_ (Jones)~~
-- acp (justin is working on a theme, but it also needs to be implemented)
+- ~acp (justin is working on a theme, but it also needs to be implemented) (Josh H.)~
 - announcements (general topic options)
 - moderators (permissions first)
 - captchas (permissions/settings first)
