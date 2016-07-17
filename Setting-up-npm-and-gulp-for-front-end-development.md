@@ -14,10 +14,10 @@ npm install -g gulp
 
 # Installing dependencies
 
-Navigate to the MyBB 2.0 public directory:
+Navigate to the MyBB 2.0 directory:
 
 ```
-cd <PATH TO WHERE YOU CHECKED OUT THE REPOSITORY>/public
+cd <PATH TO WHERE YOU CHECKED OUT THE REPOSITORY>/
 npm install
 ```
 
