@@ -2,7 +2,7 @@ Front end development (`CSS` and `JavaScript`) uses `gulp` to manage builds, wit
 
 # First Steps
 
-The first step is to install `node.js` only our machine. This varies by operating system, check here for instructions: http://nodejs.org/download
+The first step is to install `node.js` on your machine. This varies by operating system, check here for instructions: http://nodejs.org/download
 
 # Setting up Gulp
 
