@@ -44,7 +44,7 @@
     $ php artisan migrate
     ```
 
-7. (Optional) Add Debug Data (aka Seeds)
+7. Add Debug Data (aka Seeds)
 
    ```shell
    $ php artisan db:seed
