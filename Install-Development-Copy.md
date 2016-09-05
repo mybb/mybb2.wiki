@@ -22,39 +22,39 @@ apt-get install build-essential
     $ git clone git@github.com:mybb/mybb2.git
     ```
 
-2. Give write permissions to the `storage/` directory.
+4. Give write permissions to the `storage/` directory.
 
     ```shell
     $ chmod -R 777 storage/
     ```
 
-3. Install Composer dependencies.
+5. Install Composer dependencies.
 
     ```shell
     $ composer install
     ```
 
-4. Create your environment file and edit it accordingly. In a default Homestead environment you can leave the copy untouched and everything will work right out of the box.
+6. Create your environment file and edit it accordingly. In a default Homestead environment you can leave the copy untouched and everything will work right out of the box.
 
     ```shell
     $ cp .env.example .env
     $ vim .env
     ```
 
-5. Publish assets by packages
+7. Publish assets by packages
 
    ```shell
    $ php artisan vendor:publish
    ```
 
-6. Install migrations table and run migrations.
+8. Install migrations table and run migrations.
 
     ```shell
     $ php artisan migrate:install
     $ php artisan migrate
     ```
 
-7. Add Debug Data (aka Seeds)
+9. Add Debug Data (aka Seeds)
 
    ```shell
    $ php artisan db:seed
