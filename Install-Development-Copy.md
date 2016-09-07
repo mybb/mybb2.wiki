@@ -1,3 +1,5 @@
+#STOP FUCKING CHANGING THE FILES.
+
 # Setup the Development Environment
 
 * Install and setup a [Homestead environment](http://laravel.com/docs/5.0/homestead).
@@ -14,12 +16,12 @@ apt-get upgrade
 Installing Essential Packages
 ```sh
 apt-get install build-essential
+apt-get install git
 ```
 Clone the repository under `/home/vagrant/Code/` inside the Homestead environment.
 
-    ```shell
     $ git clone git@github.com:mybb/mybb2.git
-    ```
+
 Give write permissions to the `storage/` directory.
 
     ```shell
