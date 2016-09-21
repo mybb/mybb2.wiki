@@ -23,7 +23,11 @@ apt-get install git
 Clone the repository under `/home/vagrant/Code/` inside the Homestead environment.
 
 ```
-$ git clone git@github.com:mybb/mybb2.git
+$ git clone https://github.com/mybb/mybb2.git
+```
+
+```
+mv mybb2* .
 ```
 
 Give write permissions to the `storage/` directory.
