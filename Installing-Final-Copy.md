@@ -51,7 +51,7 @@ rm index.html
 ```
 Downloading MyBB
 ```
-$ git clone https://github.com/mybb/mybb2.git
+git clone https://github.com/mybb/mybb2.git
 mv mybb2* .
 rm -rf mybb2
 ```
