@@ -67,6 +67,6 @@ mv Official-Folder* .
 rm -rf Official-Folder
 ```
 # CentOS / Red Hat Enterprise Linux
-#soon
+soon
 # Fedora
-#soon
+soon
