@@ -1,4 +1,3 @@
-# Follow The Steps
 Basic Stuff
 ```
 sudo su
