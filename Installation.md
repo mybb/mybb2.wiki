@@ -17,7 +17,6 @@ apt-get install libapache2-modsecurity
 apt-get install unzip
 ```
 Installing MySQL
-
 ```
 sudo apt-get install mysql-server php5-mysql
 ```
