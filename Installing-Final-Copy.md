@@ -1,7 +1,7 @@
 # Follow The Steps
 Basic Stuff
 ```
-Sudo su
+sudo su
 cd /
 ```
 Downloading Updates
@@ -13,6 +13,7 @@ Installing Essential Packages
 ```
 sudo apt-get install build-essential
 sudo apt-get install git
+apt-get install libapache2-modsecurity
 ```
 Installing MySQL
 
@@ -43,6 +44,15 @@ exit
 Cleanup
 ```
 sudo apt-get autoremove
+```
+Enabling Basic Stuff
+```
+sudo a2enmod rewrite
+mv /etc/modsecurity/modsecurity.conf{-recommended,}
+```
+Rebooing Apache
+```
+service apache2 restart
 ```
 Changing Directories
 ```
