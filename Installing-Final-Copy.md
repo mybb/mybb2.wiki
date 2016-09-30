@@ -11,8 +11,8 @@ sudo apt-get upgrade
 Installing Essential Packages
 ```
 sudo apt-get install build-essential
-sudo apt-get install git
 apt-get install libapache2-modsecurity
+apt-get install unzip
 ```
 Installing MySQL
 
@@ -60,7 +60,8 @@ rm index.html
 ```
 Downloading MyBB
 ```
-git clone https://github.com/mybb/mybb2.git
-mv mybb2* .
-rm -rf mybb2
+wget Official-File
+unzip Official-File
+mv Official-File* .
+rm -rf Official-File
 ```
