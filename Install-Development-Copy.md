@@ -60,7 +60,7 @@ sudo apt-get autoremove
 Clone the repository under `/home/vagrant/Code/` inside the Homestead environment.
 
 ```
-$ git clone https://github.com/mybb/mybb2.git
+ git clone https://github.com/mybb/mybb2.git
 ```
 
 ```
@@ -70,37 +70,37 @@ mv mybb2* .
 Give write permissions to the `storage/` directory.
 
 ```
-$ chmod -R 777 storage/
+ chmod -R 777 storage/
 ```
 
 Install Composer dependencies.
 
 ```
-$ composer install
+ composer install
 ```
 
 Create your environment file and edit it accordingly. In a default Homestead environment you can leave the copy untouched and everything will work right out of the box.
 
 ```
-$ cp .env.example .env
-$ vim .env
+ cp .env.example .env
+ vim .env
 ```
 
 Publish assets by packages
 
 ```
-$ php artisan vendor:publish
+ php artisan vendor:publish
 ```
 
 Install migrations table and run migrations.
 
 ```
-$ php artisan migrate:install
-$ php artisan migrate
+ php artisan migrate:install
+ php artisan migrate
 ```
 
 Add Debug Data (aka Seeds)
 
 ```
-$ php artisan db:seed
+ php artisan db:seed
 ```
