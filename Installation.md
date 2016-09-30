@@ -66,3 +66,7 @@ unzip Official-File
 mv Official-Folder* .
 rm -rf Official-Folder
 ```
+# CentOS / Red Hat Enterprise Linux
+#soon
+# Fedora
+#soon
