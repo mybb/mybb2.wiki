@@ -52,6 +52,10 @@ GRANT ALL PRIVILEGES ON NAME-YOUR-DB.* TO 'YOUR-DB-USER'@'localhost' IDENTIFIED 
 FLUSH PRIVILEGES;
 exit
 ```
+Cleanup
+```
+sudo apt-get autoremove
+```
 
 Clone the repository under `/home/vagrant/Code/` inside the Homestead environment.
 
