@@ -1,4 +1,4 @@
-Basic Stuff
+# Debian / Ubuntu
 ```
 sudo su
 cd /
