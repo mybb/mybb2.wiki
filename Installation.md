@@ -1,3 +1,4 @@
+## Great! You are going to install MyBB 2.0!
 # Debian / Ubuntu
 ```
 sudo su
