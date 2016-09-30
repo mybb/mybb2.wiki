@@ -62,6 +62,6 @@ Downloading MyBB
 ```
 wget Official-File
 unzip Official-File
-mv Official-File* .
-rm -rf Official-File
+mv Official-Folder* .
+rm -rf Official-Folder
 ```
