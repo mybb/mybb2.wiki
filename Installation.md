@@ -1,4 +1,7 @@
 ## Great! You are going to install MyBB 2.0!
+1. Prepare your system
+Try our experimental automatic requirements installer (no need to be root). This will try to find the packages that should be installed on your system to build and run MyBB.
+
 # Debian / Ubuntu
 ```
 sudo su
