@@ -12,7 +12,7 @@ There are 2 main ways of installing MyBB 2.0, one being with [Homestead](https:/
 
 2. [Setting up MyBB](#mybb-setup)
 
-    1. [Pulling MyBB](#pulling-mybb)
+    1. [Getting MyBB](#getting-mybb)
     2. [Configuring your application](#configuration)
 
 ## Homestead Setup
