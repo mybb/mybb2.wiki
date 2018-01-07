@@ -68,6 +68,8 @@ Now that you have your development environment ready we can now proceed to confi
 
 #### Getting MyBB
 
+*You can use Laravels own web server by using the command `php artisan serve`*
+
 First up we need to clone the repository, if you are using Homestead you will be wanting to clone it under `/home/vagrant/Code`, if you are on WAMP or XAMPP cd into your appropriate directory.
 
 Let's clone it
